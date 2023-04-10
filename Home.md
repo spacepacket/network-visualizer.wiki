@@ -1,8 +1,7 @@
-Welcome to the network-visualizer wiki!
+# network-visualizer
 
 ![Imagine what this 3D image would look like](https://github.com/spacepacket/network-visualizer/blob/main/10dot5morning.jpg)
 
-# network-visualizer
 Generate beautiful 3d images of your network from OmniPeek Expert Flow Statistics csv files. 
 
 Yes, that means go to https://liveaction.com and get a trial of Omnipeek for Windows. You will love it
