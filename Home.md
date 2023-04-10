@@ -10,10 +10,12 @@ Install Node.js and npm:
 To get started with React, you need to have Node.js and npm installed on your computer. Download the latest version of Node.js from https://nodejs.org/ and follow the installation instructions.
 
 Create a new React project: 
-Open your terminal or command prompt and run the following command to create a new React project:
+Open your terminal or command prompt and run the following commands to create a new React project:
 
 npx create-react-app network-visualizer
+
 cd network-visualizer
+
 npm install react-force-graph
 
 Open the src/App.js file and replace its content with the following code with the code in App.js in this repo
